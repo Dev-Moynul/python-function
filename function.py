@@ -1,4 +1,4 @@
 def myfunc():
     x="awesome"
-    print("Python is "+ x)
+    print("Python is " + x)
 myfunc()
